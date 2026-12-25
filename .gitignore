@@ -2,8 +2,7 @@ bin/
 obj/
 dist/
 Output/
-
+target/
+*.rs.bk
 *.user
-*.suo
-*.tmp
-*.log
+.vs/
